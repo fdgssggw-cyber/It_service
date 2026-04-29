@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="meta.title">Премиальный сервисный центр — ремонт ПК, ноутбуков и печать</title>
+    <meta name="description" content="Прайс-лист: печать и ремонт. Прозрачные цены без сюрпризов." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="bg-orbs" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <header class="header glass">
+      <div class="container header__inner">
+        <a class="logo" href="./index.html" aria-label="Главная">
+          <span class="logo__mark">NX</span>
+          <span class="logo__text" data-i18n="brand.name">Айти‑Техно Сервис</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav__link" href="./index.html" data-i18n="nav.home">Главная</a>
+          <a class="nav__link" href="./uslugi.html" data-i18n="nav.services">Услуги</a>
+          <a class="nav__link" href="./pricing.html" data-i18n="nav.pricing">Прайс</a>
+          <a class="nav__link" href="./shop.html" data-i18n="nav.shop">Магазин</a>
+          <a class="nav__link" href="./index.html" data-i18n="nav.contacts">Контакты</a>
+        </nav>
+
+        <div class="header__actions">
+          <div class="segmented glass glass--soft" role="group" aria-label="Language switcher">
+            <button class="segmented__btn" data-lang="ru" type="button">RU</button>
+            <button class="segmented__btn" data-lang="kg" type="button">KG</button>
+            <button class="segmented__btn" data-lang="en" type="button">EN</button>
+          </div>
+
+          <button class="icon-btn glass glass--soft" id="themeToggle" type="button" aria-label="Toggle theme">
+            <span class="icon-btn__dot" aria-hidden="true"></span>
+            <span class="icon-btn__text" data-i18n="ui.theme">Тема</span>
+          </button>
+
+          <button class="burger icon-btn glass glass--soft" id="burger" type="button" aria-label="Menu">
+            <span class="burger__dots" aria-hidden="true">
+              <span class="burger__dot"></span>
+              <span class="burger__dot"></span>
+              <span class="burger__dot"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav glass" id="mobileNav" hidden>
+        <div class="mobile-nav__head">
+          <div class="mobile-nav__title" data-i18n="ui.menu">Меню</div>
+          <button class="btn btn--ghost btn--sm" type="button" data-menu-close>Свернуть</button>
+        </div>
+        <a class="mobile-nav__link" href="./index.html" data-i18n="nav.home">Главная</a>
+        <a class="mobile-nav__link" href="./uslugi.html" data-i18n="nav.services">Услуги</a>
+        <a class="mobile-nav__link" href="./pricing.html" data-i18n="nav.pricing">Прайс</a>
+        <a class="mobile-nav__link" href="./shop.html" data-i18n="nav.shop">Магазин</a>
+        <a class="mobile-nav__link" href="./index.html" data-i18n="nav.contacts">Контакты</a>
+        <a class="mobile-nav__link" href="./about.html" data-i18n="nav.about">О нас</a>
+        <a class="mobile-nav__link" href="./index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a class="mobile-nav__link" href="./gallery.html" data-i18n="nav.gallery">Галерея</a>
+        <a class="mobile-nav__link mobile-nav__link--accent" href="./order.html" data-i18n="nav.order">Заказать</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" style="padding-bottom: 0">
+        <div class="hero__media" aria-hidden="true">
+          <div class="hero__overlay"></div>
+          <div class="hero__parallax" data-parallax>
+            <img
+              class="hero__img"
+              src="https://images.unsplash.com/photo-1526948128573-703ee1aeb6fa?auto=format&fit=crop&w=2400&q=80"
+              alt=""
+              loading="eager"
+            />
+          </div>
+        </div>
+
+        <div class="container hero__inner">
+          <div class="hero__card glass reveal">
+            <div class="badge">
+              <span class="badge__dot"></span>
+              <span data-i18n="pricing.title">Прайс</span>
+            </div>
+            <h1 class="hero__title" data-i18n="pricing.title">Прайс</h1>
+            <p class="hero__subtitle" data-i18n="pricing.subtitle">Прозрачные цены. Без сюрпризов.</p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="./print.html" data-i18n="print.title">Заказ печати</a>
+              <a class="btn btn--ghost" href="./repair.html" data-i18n="repair.title">Запись на ремонт</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" style="padding-top: 34px">
+        <div class="container">
+          <div class="grid grid--2">
+            <div class="panel glass reveal">
+              <h3 class="h3" data-i18n="pricing.print.title">Печать</h3>
+              <ul class="price-list">
+                <li><span data-i18n="pricing.print.items.a4bw">ч/б A4</span><span>6 сом</span></li>
+                <li><span data-i18n="pricing.print.items.color">цветные</span><span>15 сом</span></li>
+                <li><span data-i18n="pricing.print.items.photo">фото</span><span>15 сом</span></li>
+                <li><span data-i18n="pricing.print.items.gloss115">глянцевая 115</span><span>30 сом</span></li>
+                <li><span data-i18n="pricing.print.items.gloss150">150</span><span>40 сом</span></li>
+                <li><span data-i18n="pricing.print.items.gloss230">230</span><span>50 сом</span></li>
+                <li><span data-i18n="pricing.print.items.gloss300">300</span><span>60 сом</span></li>
+                <li><span data-i18n="pricing.print.items.a3">A3</span><span>40 сом</span></li>
+                <li><span data-i18n="pricing.print.items.a3gloss">A3 глянец</span><span>100 сом</span></li>
+              </ul>
+            </div>
+
+            <div class="panel glass reveal">
+              <h3 class="h3" data-i18n="pricing.repair.title">Ремонт</h3>
+              <ul class="price-list">
+                <li>
+                  <span data-i18n="pricing.repair.items.diag">диагностика</span>
+                  <span data-i18n="pricing.repair.items.diagValue">бесплатно</span>
+                </li>
+                <li><span data-i18n="pricing.repair.items.clean">чистка</span><span>от 700</span></li>
+                <li><span data-i18n="pricing.repair.items.windows">Windows</span><span>от 800</span></li>
+                <li><span data-i18n="pricing.repair.items.virus">вирусы</span><span>от 600</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <div class="logo logo--small">
+            <span class="logo__mark">NX</span>
+            <span class="logo__text" data-i18n="brand.name">Айти‑Техно Сервис</span>
+          </div>
+          <p class="muted" data-i18n="footer.tagline">Премиальный сервисный центр компьютерных услуг.</p>
+        </div>
+
+        <div class="footer__cols">
+          <div class="footer__col">
+            <div class="footer__title" data-i18n="footer.links">Ссылки</div>
+            <a href="./uslugi.html" data-i18n="nav.services">Услуги</a>
+            <a href="./pricing.html" data-i18n="nav.pricing">Прайс</a>
+            <a href="./shop.html" data-i18n="nav.shop">Магазин</a>
+          </div>
+          <div class="footer__col">
+            <div class="footer__title" data-i18n="footer.social">Соцсети</div>
+            <a href="#" aria-disabled="true" class="disabled">Instagram</a>
+            <a href="#" aria-disabled="true" class="disabled">Telegram</a>
+            <a href="#" aria-disabled="true" class="disabled">WhatsApp</a>
+          </div>
+          <div class="footer__col">
+            <div class="footer__title" data-i18n="footer.admin">Админ</div>
+            <a href="./admin.php" target="_blank" rel="noreferrer" data-i18n="footer.phpAdmin">PHP заявки</a>
+            <a href="./shop_backend/README.md" target="_blank" rel="noreferrer" data-i18n="footer.djangoAdmin">Django админ</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span class="muted">© <span id="year"></span> <span data-i18n="brand.name">Айти‑Техно Сервис</span></span>
+        <span class="muted" data-i18n="footer.rights">Все права защищены</span>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+

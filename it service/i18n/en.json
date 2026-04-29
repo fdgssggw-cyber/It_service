@@ -1,0 +1,243 @@
+{
+  "meta": { "title": "Premium service center — PC/laptop repair & printing" },
+  "brand": { "name": "IT‑Techno Service" },
+  "ui": { "theme": "Theme", "menu": "Menu" },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "pricing": "Pricing",
+    "shop": "Shop",
+    "contacts": "Contacts",
+    "about": "About",
+    "faq": "FAQ",
+    "gallery": "Gallery",
+    "order": "Order"
+  },
+  "hero": {
+    "badge": "Premium service • Repair • Printing • Shop",
+    "title": "Next‑level computer services",
+    "subtitle": "Apple‑style quality: precise diagnostics, clean work, transparent pricing, and a smooth online order flow.",
+    "cta": { "order": "Order", "shop": "Shop" },
+    "stats": { "turnaround": "Turnaround", "diagnostics": "Diagnostics", "rating": "Rating" }
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Precision, clean results, premium care.",
+    "items": {
+      "pc": { "title": "PC Repair", "desc": "Builds, upgrades, diagnostics, parts replacement." },
+      "laptop": { "title": "Laptop Repair", "desc": "Hinges, keyboards, displays, cooling, power issues." },
+      "printer": { "title": "Printer Repair", "desc": "Maintenance, rollers, print units, firmware." },
+      "windows": { "title": "Windows Install", "desc": "Drivers, tuning, data migration, setup." },
+      "av": { "title": "Antivirus", "desc": "Malware removal, protection, safe‑use guidance." },
+      "cleaning": { "title": "Cleaning", "desc": "Thermal paste, dust, fans — cooler and quieter." }
+    },
+    "cards": {
+      "pc": { "title": "Computer Repair", "items": ["Diagnostics","Windows installation and setup","Virus removal and system optimization","Parts replacement (HDD, SSD, RAM, PSU)","Dust cleaning and thermal paste replacement","Internet and network setup"] },
+      "laptop": { "title": "Laptop Repair", "items": ["Diagnostics","Screen (matrix) replacement","Keyboard and touchpad repair","Battery replacement","Cooling system cleaning","Port repair (charging, USB, etc.)","Software installation and setup"] },
+      "printer": { "title": "Printer Repair", "items": ["Diagnostics and maintenance","Cartridge refilling","Cartridge and parts replacement","Paper jam removal","Print head cleaning","PC/network setup and connection","Laser and inkjet printer repair"] },
+      "extra": { "title": "Additional Services", "items": ["Custom PC builds","PC and laptop upgrades","Data recovery","Software installation (Office, drivers, etc.)","Wi-Fi and router setup","Consultation and equipment selection"] },
+      "onsite": { "title": "On-site Master", "items": ["Home and office visits","Urgent repair"] },
+      "windows": { "title": "Windows Installation", "desc": "Drivers, optimization, data transfer, settings." },
+      "contacts": { "desc": "Map, phone, and business hours.", "link": "Go →" }
+    }
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "A service where details matter — from diagnostics to delivery.",
+    "bullets": {
+      "b1": "Premium repair & builds with clean craftsmanship.",
+      "b2": "Neat work: cable management, thermal interfaces, testing.",
+      "b3": "Transparent communication: we confirm pricing before work starts."
+    },
+    "stats": {
+      "title": "Our Company in Numbers",
+      "subtitle": "Result of years of work and client trust.",
+      "years": "Years on the market",
+      "clients": "Satisfied clients",
+      "services": "Types of services",
+      "guarantee": "Quality guarantee"
+    }
+  },
+  "features": {
+    "title": "Why choose us",
+    "subtitle": "Speed, quality and care in every request.",
+    "items": {
+      "f1": { "title": "Accurate diagnostics", "desc": "We fix causes, not symptoms." },
+      "f2": { "title": "Clean repair", "desc": "ESD safety, cleaning, testing." },
+      "f3": { "title": "Transparent pricing", "desc": "Confirm and lock the price upfront." },
+      "f4": { "title": "Warranty", "desc": "Warranty on work and parts." }
+    }
+  },
+  "process": {
+    "title": "How it works",
+    "steps": {
+      "s1": { "title": "Request", "desc": "Submit online or call us." },
+      "s2": { "title": "Diagnostics", "desc": "We check and propose a plan." },
+      "s3": { "title": "Repair", "desc": "We fix carefully and test." },
+      "s4": { "title": "Delivery", "desc": "We show results and recommendations." }
+    }
+  },
+  "gallery": { "title": "Gallery", "subtitle": "Real photos and the service vibe" },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Common questions",
+    "q1": "How long does a repair take?",
+    "a1": "Typically 24–48 hours depending on complexity and parts.",
+    "q2": "How can I leave a review?",
+    "a2": "Message us via the Contacts page — we’ll add your review to the website."
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Transparent pricing. No surprises.",
+    "print": {
+      "title": "Printing",
+      "items": {
+        "a4bw": "Black & White A4",
+        "color": "Color A4",
+        "photo": "Photo printing",
+        "gloss115": "Glossy paper 115 g/m²",
+        "gloss150": "Glossy paper 150 g/m²",
+        "gloss230": "Glossy paper 230 g/m²",
+        "gloss300": "Glossy paper 300 g/m²",
+        "a3": "A3 printing",
+        "a3gloss": "Glossy paper A3"
+      }
+    },
+    "repair": {
+      "title": "Repair",
+      "items": {
+        "diag": "Diagnostics",
+        "diagValue": "Free",
+        "clean": "Cleaning",
+        "windows": "Windows",
+        "virus": "Viruses"
+      }
+    }
+  },
+  "print": {
+    "title": "Print order",
+    "titleShort": "Print",
+    "subtitle": "Upload your file — we’ll prepare everything neatly and on time.",
+    "paper": "Paper type",
+    "qty": "Quantity",
+    "file": "File",
+    "readyDate": "Ready date",
+    "submit": "Send to print",
+    "hint": "We’ll contact you to confirm.",
+    "success": "Order sent successfully!",
+    "bw": "B/W",
+    "colorShort": "Color",
+    "colorMode": "Color mode",
+    "estimatedPrice": "Estimated price",
+    "dropzoneTitle": "Drop file here",
+    "dropzoneHint": "or click to select",
+    "dropzoneWarning": "⚠️ For Word files enter pages manually",
+    "wordPagesHint": "Enter the number of pages in the file",
+    "filePagesLabel": "Pages in file: {pages}",
+    "manualPages": "Number of pages in file",
+    "paperOptions": {
+      "a4bw": "Black & White A4",
+      "color": "Color A4",
+      "photo": "Photo printing",
+      "gloss115": "Glossy paper 115 g/m²",
+      "gloss150": "Glossy paper 150 g/m²",
+      "gloss230": "Glossy paper 230 g/m²",
+      "gloss300": "Glossy paper 300 g/m²",
+      "a3": "A3 printing",
+      "a3gloss": "Glossy paper A3"
+    }
+  },
+  "order": {
+    "badge": "Place an order",
+    "title": "Order services",
+    "subtitle": "Choose the service type and fill the form — we will contact you to confirm.",
+    "instructionsTitle": "How to place an order",
+    "serviceType": "Service type",
+    "repairTitle": "Device repair",
+    "repairStep1": "Select device type",
+    "repairStep2": "Describe the problem in detail",
+    "repairStep3": "Enter date and phone",
+    "repairStep4": "A technician will call to confirm",
+    "printTitle": "Document printing",
+    "printStep1": "Select paper type and color mode",
+    "printStep2": "Upload a file (PDF, Word, Excel, PowerPoint, image)",
+    "printStep3": "For Word files enter page count manually",
+    "printStep4": "Enter number of copies",
+    "printStep5": "Price is calculated automatically",
+    "printSuccess": "Print order sent successfully!",
+    "repairSuccess": "Repair request sent successfully!",
+    "orderNumber": "Order number",
+    "newOrder": "New order",
+    "device": "Device",
+    "devicePlaceholder": "Select device",
+    "emailOptional": "Email (optional)",
+    "extraNotes": "Additional notes",
+    "printKind": "Print type",
+    "documents": "Documents",
+    "photo": "Photo",
+    "afterSubmit": "After submission you will receive an order number. We will contact you to confirm details."
+  },
+  "repair": {
+    "title": "Repair booking",
+    "titleShort": "Repair",
+    "subtitle": "Describe the issue — we’ll be ready before you arrive.",
+    "name": "Name",
+    "phone": "Phone",
+    "problem": "Issue",
+    "date": "Date",
+    "submit": "Book",
+    "admin": "Admin",
+    "success": "Request sent successfully!",
+    "newRequest": "New request",
+    "devicePc": "PC",
+    "deviceLaptop": "Laptop",
+    "devicePrinter": "Printer",
+    "deviceOther": "Other"
+  },
+  "shop": { "title": "Shop", "subtitle": "Accessories & consumables. City delivery available.", "addToCart": "Add to cart" },
+  "cart": { "title": "Cart", "clear": "Clear", "total": "Total", "empty": "Your cart is empty" },
+  "checkout": {
+    "name": "Name",
+    "phone": "Phone",
+    "address": "Address",
+    "submit": "Place order",
+    "emptyCart": "Add items to your cart.",
+    "success": "Order sent. We’ll contact you.",
+    "fail": "Failed to send the order. Check the server."
+  },
+  "contacts": {
+    "title": "Contacts",
+    "subtitle": "We’re nearby. Get a route in one click.",
+    "infoTitle": "Service center",
+    "coordsLabel": "Coordinates",
+    "hoursLabel": "Hours",
+    "hours": "Mon–Sat 09:00–19:00",
+    "route": "Route",
+    "backTop": "Back to top"
+  },
+  "reviews": {
+    "title": "Reviews",
+    "subtitle": "Rating is the result of stable quality.",
+    "formTitle": "Leave a Review",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "Enter your name",
+    "ratingLabel": "Rating",
+    "textLabel": "Your Review",
+    "textPlaceholder": "Tell us about your experience",
+    "submit": "Submit Review",
+    "success": "Thank you for your review!",
+    "r1": { "text": "Great service! Replaced laptop screen in one day. Everything was neat and with warranty.", "author": "Alexey" },
+    "r2": { "text": "Cleaned computer from dust — now runs quieter and cooler. Recommend!", "author": "Marina" },
+    "r3": { "text": "Document printing always on time, good quality. Convenient to order online.", "author": "Dmitry" }
+  },
+  "footer": {
+    "tagline": "Premium computer service center.",
+    "links": "Links",
+    "social": "Social",
+    "admin": "Admin",
+    "phpAdmin": "PHP requests",
+    "djangoAdmin": "Django admin",
+    "rights": "All rights reserved"
+  }
+}
+
